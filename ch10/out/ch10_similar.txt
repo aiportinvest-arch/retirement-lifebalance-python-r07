@@ -1,0 +1,18 @@
+'prepare' 의 가중값: 0.0 (네 직업 모두에 있는 낱말)
+  가상 위험담당: 유사도 0.267
+  가상 상담사: 유사도 0.103
+  가상 요리사: 유사도 0.000
+
+13-2051.00 Financial and Investment Analysts
+  자료 포괄 46.2%, 자동화 36.8%
+  실린 업무의 중요도 값 종류: [3.0]
+  0.361  자동화 32.8%  포괄 33.3%  Financial Risk Specialists
+  0.201  자동화 47.8%  포괄 30.5%  Investment Fund Managers
+  0.189  자동화 26.1%  포괄 34.1%  Personal Financial Advisors
+  0.182  자동화 44.4%  포괄 28.2%  Financial Managers
+  0.177  자동화 38.0%  포괄 40.2%  Securities, Commodities, and Financial Services Sales Agents
+  0.155  자동화 46.7%  포괄 43.2%  Financial Quantitative Analysts
+
+직업 923개, 자동화 값이 없는 직업 350개
+  자료 포괄 20% 미만인 직업 694개
+  서로를 여섯 후보에 넣은 연결 58%
