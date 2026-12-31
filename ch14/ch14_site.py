@@ -4,7 +4,7 @@ from pathlib import Path
 
 root = os.environ.get("AIPORT_ROOT")
 if not root:
-    print("사이트 소스가 없으면 try/out/ch14_site.txt 출력을 읽는다")
+    print("사이트 소스가 없으면 ch14/out/ch14_site.txt 출력을 읽는다")
     sys.exit(2)
 site = Path(root) / "site"
 

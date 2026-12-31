@@ -9,7 +9,7 @@ if not root:
 
 def check(name, got, want, tol=1e-6):
     assert abs(got - want) <= tol, (name, got, want)
-    print("  %-34s %12.6f  (기대 %s)" % (name, got, want))
+    print("  %-22s %11.6f (기대 %.9g)" % (name, got, want))
 
 print("손계산")
 check("인적자본 r=5% 3년", sum(100 / 1.05 ** t for t in (1, 2, 3)), 272.3248029370478)
